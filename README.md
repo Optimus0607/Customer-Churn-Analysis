@@ -24,11 +24,17 @@ Internet service type
 Demographics (e.g., senior citizens)
 
 🛠️ Tools & Technologies Used
+
 Python 🐍
+
 Pandas
+
 NumPy
+
 Matplotlib
+
 Seaborn
+
 Jupyter Notebook
 
 📊 Key Insights
