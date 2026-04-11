@@ -1,6 +1,7 @@
 # Customer-Churn-Analysis
 
 📊 Customer Churn Analysis Project
+
 📌 Overview
 
 This project focuses on analyzing customer churn behavior to identify key factors that influence why customers leave a company. The analysis leverages data visualization and exploratory data analysis (EDA) techniques to uncover actionable insights.
@@ -12,6 +13,8 @@ The main objective of this project is to:
 Analyze customer churn patterns
 Identify key factors affecting churn
 Provide data-driven recommendations to improve customer retention
+
+
 📂 Dataset
 The dataset includes customer information such as:
 Contract type
@@ -19,6 +22,7 @@ Payment method
 Tenure
 Internet service type
 Demographics (e.g., senior citizens)
+
 🛠️ Tools & Technologies Used
 Python 🐍
 Pandas
@@ -26,6 +30,7 @@ NumPy
 Matplotlib
 Seaborn
 Jupyter Notebook
+
 📊 Key Insights
 📄 Contract Type
 Customers on month-to-month contracts have the highest churn rate (~42%)
